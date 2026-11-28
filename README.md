@@ -1,5 +1,12 @@
 # Web Development Fundamentals
 
+### A hands-on frontend learning journey
+
+![Frontend](https://img.shields.io/badge/Frontend-B8A4E3?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-F9B7D6?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full_Stack-A8DDF0?style=for-the-badge)
+
+
 Welcome to my **Frontend Web Development** learning repository! This space documents my progress, practice, and evolution in building interactive, responsive, and intuitive web interfaces based on hands-on practice and real designs.
 
 ---
