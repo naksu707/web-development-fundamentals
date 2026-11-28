@@ -1,12 +1,17 @@
+<div align="center">
+
 # Web Development Fundamentals
 
 ### A hands-on frontend learning journey
 
-![Frontend](https://img.shields.io/badge/Frontend-B8A4E3?style=for-the-badge)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-F9B7D6?style=for-the-badge)
-![Full Stack](https://img.shields.io/badge/Full_Stack-A8DDF0?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-F9B7D6?style=for-the-badge&logo=html5&logoColor=5B4688)
+![CSS3](https://img.shields.io/badge/CSS3-D4B8F5?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-B8A4E3?style=for-the-badge&logo=javascript&logoColor=5B4688)
+![Python](https://img.shields.io/badge/Python-ADBEF7?style=for-the-badge&logo=python&logoColor=5B4688)
+![Flask](https://img.shields.io/badge/Flask-A8DDF0?style=for-the-badge&logo=flask&logoColor=5B4688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FBE3A9?style=for-the-badge&logo=postgresql&logoColor=5B4688)
 
-
+</div>
 Welcome to my **Frontend Web Development** learning repository! This space documents my progress, practice, and evolution in building interactive, responsive, and intuitive web interfaces based on hands-on practice and real designs.
 
 ---
