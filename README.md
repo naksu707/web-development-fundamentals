@@ -169,3 +169,4 @@ A full-stack web platform designed for travel and trip management. It allows use
 Made by 💜 **[Maria Jose Ospina](https://github.com/naksu707)** 💜
 
 </div>
+
